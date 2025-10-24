@@ -1,0 +1,32 @@
+# Core Requirements (Essential)
+pandas>=1.3.0
+requests>=2.25.0
+beautifulsoup4>=4.9.0
+textblob>=0.15.0
+
+# Optional but Recommended
+nltk>=3.6.0          # For VADER sentiment analysis
+transformers>=4.10.0  # For RoBERTa sentiment analysis (requires more resources)
+torch>=1.9.0         # PyTorch backend for transformers
+
+# Social Media Scraping (Optional)
+snscrape>=0.4.0      # Twitter scraping without API
+psaw>=0.1.0          # Reddit scraping via Pushshift API
+
+# Data Visualization (Optional)
+matplotlib>=3.3.0
+seaborn>=0.11.0
+plotly>=5.0.0
+
+# Web App Creation (Optional)  
+streamlit>=1.0.0
+
+# Additional Utilities (Optional)
+lxml>=4.6.0          # Faster XML/HTML parsing
+selenium>=4.0.0      # Browser automation for complex scraping
+fake-useragent>=0.1.11  # Random user agents
+
+# Alternative APIs (Paid but with free tiers)
+# apify-client        # For Apify scrapers
+# tweepy>=4.0.0       # Official Twitter API (requires keys)
+# praw>=7.0.0         # Official Reddit API (requires keys)
